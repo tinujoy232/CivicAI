@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Database backups
+*.dump
+*.sql
+
+# Local files
+backend/uploads/
+backend/rag_data/
+
+# IDE
+.vscode/
